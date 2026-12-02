@@ -1516,6 +1516,11 @@ hash = "7932fbacc370edc6fd2577784800fd3d8baf7ceffa7d8ef0ac927ec13a62f16a"
 metafile = true
 
 [[files]]
+file = "mods/offroad-copycaatwheels.pw.toml"
+hash = "a4002ae36ef66c4299dcf40f9512c5d21c3eb63f4a18efc125599d8ce4963ef9"
+metafile = true
+
+[[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "7d1d55e398c4c02a4845969bddadf890d57d95d970b67fb36338e28af593733d"
 metafile = true
