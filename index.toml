@@ -1166,6 +1166,16 @@ hash = "f341b8307a3a9efd08d777fb4e572351ca0dac96a280efbd6ecb0e838420f905"
 metafile = true
 
 [[files]]
+file = "mods/create-more-linked-remote.pw.toml"
+hash = "12329706d9720921132457af6ccbef816018b850fbc7dbc9b53d983bce913592"
+metafile = true
+
+[[files]]
+file = "mods/create-more-package-couriers.pw.toml"
+hash = "3cf5c899fd967be701272b413207fe27bb360304085d7b27656dac17109f526e"
+metafile = true
+
+[[files]]
 file = "mods/create-pocket-sized.pw.toml"
 hash = "14b1585633ae6f5e1b673c44f1051273eb01d8fefe609d1f80d2551d3a956128"
 metafile = true
